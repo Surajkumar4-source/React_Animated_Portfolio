@@ -18,10 +18,7 @@ const Contact = () => {
         >
           <a href="https://www.instagram.com/officialsurajchoudhary__07?igshid=YmMyMTA2M2Y%3D" target="_blank" className="items">
             <FaInstagram className="icons" />
-          </a>
-          <a href="https://www.facebook.com">
-            <CiFacebook className="icons" />
-          </a>
+
           <a href="https://www.linkedin.com/in/suraj-choudhary-4667767hj/" target="_blank" className="items">
             <CiLinkedin className="icons" />
           </a>
